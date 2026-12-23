@@ -8,8 +8,8 @@
   "id": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#0A0C1C",
-  "theme_color": "#0A0C1C",
+  "background_color": "#061226",
+  "theme_color": "#061226",
   "categories": [
     "education",
     "productivity"
